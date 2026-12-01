@@ -72,3 +72,7 @@ After a change to the data or to the CAD builder, first regenerate the upright (
 - **Axes:** ISO 8855 (x forward, y left, z up). The origin is the ground plane at static ride height, on the front-axle line, on the vehicle centreline. Units are mm, N, MPa.
 - **Corner:** the left front corner is modelled. The right corner is its mirror image.
 - **Signs:** the sign conventions are in the docstring of `scripts/suspension.py`. The analysis definitions are in `notes/requirements.md` s7.
+
+## License
+
+Copyright (c) 2026 Navy Robson. All rights reserved for now: you are welcome to read it, and if you would like to use or adapt it (for your own team's car, say), open an issue and ask.
