@@ -1,8 +1,16 @@
 # FSAE-class front suspension
 
-An independent design by Navy Robson (Mechanical Designer, engineering student): a pushrod / rocker / inboard-coilover double-wishbone front suspension for a 10 in FSAE-class car. The code and CAD scripts were written with an AI coding assistant (Claude) to Navy's brief; see the note at the top of [SUMMARY.md](SUMMARY.md). The full write-up is [WRITEUP.md](WRITEUP.md); the one-page summary is [SUMMARY.md](SUMMARY.md).
+**A Formula Student front corner designed entirely in code:** kinematics, loads, CAD, FEA and a GD&T drawing, every number produced by a script and re-checked by CI.
 
 ![Assembly](plots/cad/r01_assembly_iso.png)
+
+```bash
+pip install -r requirements.txt
+python -m pytest tests -q      # about a minute
+python scripts/run_all.py      # the whole chain, 35-45 minutes
+```
+
+A pushrod / rocker / inboard-coilover double-wishbone front suspension for a 10 in FSAE-class car, designed independently by Navy Robson (engineering student). The code and CAD scripts were written with an AI coding assistant (Claude) to Navy's brief; see the note at the top of [SUMMARY.md](SUMMARY.md). The full write-up is [WRITEUP.md](WRITEUP.md); the one-page summary is [SUMMARY.md](SUMMARY.md).
 
 | | |
 |---|---|
