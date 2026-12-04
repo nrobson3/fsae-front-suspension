@@ -228,8 +228,9 @@ def section_marks(msp, a, b, letter, look):
 
 
 def third_angle_symbol(msp, x, y, s=6.0):
-    """Third-angle projection symbol (truncated cone: side view left of the end view)."""
-    pline(msp, [(x, y - s * 0.35), (x + s * 1.2, y - s * 0.6), (x + s * 1.2, y + s * 0.6), (x, y + s * 0.35)], "NOTE", close=True)
+    """Third-angle projection symbol: the truncated cone's side view, with its small end toward the end view on its
+    right (the first version drew the large end there, the first-angle form; found by a review on 2026-12-04)."""
+    pline(msp, [(x, y - s * 0.6), (x + s * 1.2, y - s * 0.35), (x + s * 1.2, y + s * 0.35), (x, y + s * 0.6)], "NOTE", close=True)
     cx = x + s * 2.4
     circle(msp, (cx, y), s * 0.6, "NOTE")
     circle(msp, (cx, y), s * 0.35, "NOTE")
